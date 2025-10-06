@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catálogo de Tarefas</h1>
+  <form id="form-tarefa">
+    <input type="text" id="input-tarefa" placeholder="Nova tarefa">
+    <button type="submit">Adicionar</button>
+  </form>
+  <div>
+    <button onclick="filtrar('todas')">Todas</button>
+    <button onclick="filtrar('pendente')">Pendentes</button>
+    <button onclick="filtrar('concluida')">Concluídas</button>
+  </div>
+  <ul id="lista-tarefas"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
